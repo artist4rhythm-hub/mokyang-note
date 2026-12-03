@@ -1,3 +1,4 @@
+/* v50.1 (2026-12-03): 관제탑 접속 통계 — 컴퓨터는 왼쪽 메뉴 맨 아래, 휴대폰은 더보기 › «보기» 목록(관제탑 주인에게만), 떠 있는 단추 숨김(data-menu) */
 /* ──────────────────────────────────────────────
    목자의 삶
    1단계 계정 · 조직 · 초대
@@ -26,7 +27,7 @@ import {
 } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
 
 const APP_NAME = "목자의 삶";
-const APP_VERSION = "50.0 (2026-11-24)";
+const APP_VERSION = "50.1 (2026-12-03)";
 /* 35단계 — 버전 표시: v35.0 · 2026.11.12 업데이트 */
 const verNo = () => APP_VERSION.split(" ")[0];
 const verDate = () => (APP_VERSION.match(/\((.*)\)/) || [])[1] || "";
